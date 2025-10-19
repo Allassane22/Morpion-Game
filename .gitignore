@@ -1,0 +1,8 @@
+# Dossiers à ignorer
+node_modules/
+dist/
+.env
+
+# Fichiers temporaires
+*.log
+*.tmp

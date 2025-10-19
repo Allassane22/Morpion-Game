@@ -1,0 +1,26 @@
+{
+  "name": "morpiongame",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Allassane22/Morpion-Game.git"
+  },
+  "keywords": [
+    "255"
+  ],
+  "author": "Allasane and oumar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Allassane22/Morpion-Game/issues"
+  },
+  "homepage": "https://github.com/Allassane22/Morpion-Game#readme",
+  "description": "",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.14",
+    "tailwindcss": "^4.1.14"
+  }
+}
